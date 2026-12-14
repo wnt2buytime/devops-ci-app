@@ -65,9 +65,9 @@ jobs:
     needs: test
     runs-on: ubuntu-latest
 
-    # Учебный инцидент: пока недостаточно прав для push в GHCR.
     permissions:
       contents: read
+      packages: write
 
     steps:
       - name: Checkout
